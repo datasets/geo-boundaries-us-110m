@@ -1,16 +1,18 @@
 {
   "name": "geo-boundaries-us-110m",
-  "title": "United States Polygons as GeoJSON (.geojson/.topojson) at 1:110m",
+  "title": "US State Boundaries at 1:110m as GeoJSON and TopoJSON (Natural Earth)",
   "version": "0.1.0",
-  "description": "geodata data package providing geojson polygons for United States' Internal Administrative Boundaries",
+  "description": "The 50 US states and the District of Columbia as 51 simplified polygons at 1:110 million scale, light enough for a whole-country map on a web page, as GeoJSON and TopoJSON. Each polygon carries its Natural Earth admin-1 code (USA-3514 and so on) and scale rank but no state name, so join to Natural Earth's attribute table on the code. From Natural Earth, public domain.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/geo-boundaries-us-110m.git"
   },
-  "sources": [{
-    "name": "Natural Earth",
-    "web": "http://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-1-states-provinces/"
-  }],
+  "sources": [
+    {
+      "name": "Natural Earth",
+      "web": "http://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-1-states-provinces/"
+    }
+  ],
   "keywords": [
     "topojson",
     "geojson",
@@ -18,56 +20,10 @@
     "geodata",
     "vector"
   ],
-  "licenses": [{
-    "type": "ODC-PDDL",
-    "url": "http://opendatacommons.org/licenses/pddl/1.0/"
-  }],
-  "resources": [
+  "licenses": [
     {
-      "name": "Internal administrative boundaries of the United States of America - States and Provinces",
-      "path": "json/ne_110m_admin_1_states_provinces_lakes_shp.geojson",
-      "format": "geojson",
-      "mediatype": "application/json",
-      "bytes": 110275
-    },
-    {
-      "name": "Internal administrative boundaries of the United States of America - States and Provinces",
-      "path": "json/ne_110m_admin_1_states_provinces_lakes_shp.topojson",
-      "format": "topojson",
-      "mediatype": "application/json",
-      "bytes":  5904
-    }
-  ],
-  "resources": [
-    {
-      "name": "Internal administrative boundaries of the United States of America - Without Large Lakes",
-      "path": "json/ne_110m_admin_1_states_provinces_lines.geojson",
-      "format": "geojson",
-      "mediatype": "application/json",
-      "bytes": 5361
-    },
-    {
-      "name": "Internal administrative boundaries of the United States of America - Without Large Lakes",
-      "path": "json/ne_110m_admin_1_states_provinces_lines.topojson",
-      "format": "topojson",
-      "mediatype": "application/json",
-      "bytes":  1346
-    }
-  ],
-  "resources": [
-    {
-      "name": "Internal administrative boundaries of the United States of America - Boundaries",
-      "path": "json/ne_110m_admin_1_states_provinces_shp.geojson",
-      "format": "geojson",
-      "mediatype": "application/json",
-      "bytes": 11047
-    },
-    {
-      "name": "Internal administrative boundaries of the United States of America - Boundaries",
-      "path": "json/ne_110m_admin_1_states_provinces_shp.topojson",
-      "format": "topojson",
-      "mediatype": "application/json",
-      "bytes":  2054
+      "type": "ODC-PDDL",
+      "url": "http://opendatacommons.org/licenses/pddl/1.0/"
     }
   ],
   "resources": [
@@ -83,7 +39,7 @@
       "path": "json/ne_110m_admin_1_states_provinces_shp_scale_rank.topojson",
       "format": "topojson",
       "mediatype": "application/json",
-      "bytes":  2054
+      "bytes": 2054
     }
   ],
   "bugs": {

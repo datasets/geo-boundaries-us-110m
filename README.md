@@ -3,7 +3,7 @@
 geo-boundaries-us-110m
 ======================
 
-Internal, first-order administrative boundaries and polygons for the United States (.shp), converted to .geojson (QGIS), and .topojson (http://mapshaper.org/).  
+The 50 US states and the District of Columbia as 51 simplified polygons at 1:110 million scale, light enough for a whole-country map on a web page, as GeoJSON and TopoJSON. Each polygon carries its Natural Earth admin-1 code (USA-3514 and so on) and scale rank but no state name, so join to Natural Earth's attribute table on the code. From Natural Earth, public domain.
 reference data here:  
 http://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-1-states-provinces/  
 and repo is here:  
