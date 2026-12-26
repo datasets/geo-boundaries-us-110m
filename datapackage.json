@@ -29,18 +29,20 @@
   ],
   "resources": [
     {
-      "name": "Internal administrative boundaries of the United States of America - Scale Ranks",
+      "name": "us-states-geojson",
       "path": "json/ne_110m_admin_1_states_provinces_shp_scale_rank.geojson",
       "format": "geojson",
       "mediatype": "application/json",
-      "bytes": 7127
+      "bytes": 7127,
+      "title": "Internal administrative boundaries of the United States of America - Scale Ranks"
     },
     {
-      "name": "Internal administrative boundaries of the United States of America - Scale Ranks",
+      "name": "us-states-topojson",
       "path": "json/ne_110m_admin_1_states_provinces_shp_scale_rank.topojson",
       "format": "topojson",
       "mediatype": "application/json",
-      "bytes": 2054
+      "bytes": 2054,
+      "title": "Internal administrative boundaries of the United States of America - Scale Ranks"
     }
   ],
   "bugs": {
@@ -49,5 +51,49 @@
   "homepage": "https://github.com/datasets/geo-boundaries-us-110m",
   "has_solutions": [
     "global-country-region-reference-data"
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "The United States in 51 rough outlines, light enough for a small web map",
+      "description": "50 states and the District of Columbia at 1:110 million. The shapes carry a Natural Earth code but no names; geo-admin1-us has the same states with names and two-letter codes.",
+      "resources": [
+        "us-states-geojson"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 460,
+        "projection": {
+          "type": "albersUsa"
+        },
+        "layer": [
+          {
+            "data": {
+              "url": "https://raw.githubusercontent.com/datasets/geo-boundaries-us-110m/main/json/ne_110m_admin_1_states_provinces_shp_scale_rank.geojson",
+              "format": {
+                "type": "json",
+                "property": "features"
+              }
+            },
+            "mark": {
+              "type": "geoshape",
+              "fill": "#c9ced6",
+              "stroke": "#111827",
+              "strokeWidth": 0.5
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "properties.adm1_code",
+                  "type": "nominal",
+                  "title": "Natural Earth code"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
   ]
 }
