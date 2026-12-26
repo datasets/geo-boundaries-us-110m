@@ -33,7 +33,7 @@
       "path": "json/ne_110m_admin_1_states_provinces_shp_scale_rank.geojson",
       "format": "geojson",
       "mediatype": "application/json",
-      "bytes": 7127,
+      "bytes": 71273,
       "title": "Internal administrative boundaries of the United States of America - Scale Ranks"
     },
     {
@@ -41,7 +41,7 @@
       "path": "json/ne_110m_admin_1_states_provinces_shp_scale_rank.topojson",
       "format": "topojson",
       "mediatype": "application/json",
-      "bytes": 2054,
+      "bytes": 20544,
       "title": "Internal administrative boundaries of the United States of America - Scale Ranks"
     }
   ],
