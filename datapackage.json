@@ -2,7 +2,7 @@
   "name": "geo-boundaries-us-110m",
   "title": "US State Boundaries at 1:110m as GeoJSON and TopoJSON (Natural Earth)",
   "version": "0.1.0",
-  "description": "The 50 US states and the District of Columbia as 51 simplified polygons at 1:110 million scale, light enough for a whole-country map on a web page, as GeoJSON and TopoJSON. In the GeoJSON each polygon carries its Natural Earth admin-1 code (USA-3514 and so on) and scale rank but no state name; the TopoJSON has the shapes only. From Natural Earth version 2.0.0, public domain.",
+  "description": "Utah takes just eight points to draw on this map; Alaska takes about 160. The 50 US states and the District of Columbia as 51 simplified polygons at 1:110 million scale, light enough for a whole-country map on a web page, as GeoJSON and TopoJSON. In the GeoJSON each polygon carries its Natural Earth admin-1 code (USA-3514 and so on) and scale rank but no state name; the TopoJSON has the shapes only. From Natural Earth version 2.0.0, public domain.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/geo-boundaries-us-110m.git"
